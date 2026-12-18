@@ -820,7 +820,7 @@ function mtMtCheck(tin) {
     switch (tin[7]) {
       case 'A':
       case 'P':
-        if (parseInt(chars[6], 10) === 0) { return false; }
+        if (Number.parseInt(chars[6], 10) === 0) { return false; }
         break;
       default: {
         const first_part = parseInt(chars.join('').slice(0, 5), 10);
